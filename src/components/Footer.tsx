@@ -5,7 +5,7 @@ import { CopyrightYear } from "@/components/CopyrightYear";
 export function Footer() {
   return (
     <footer className="mt-20 border-t border-line bg-card">
-      <div className="mx-auto w-full max-w-[var(--layout-max-width)] px-6 py-12">
+      <div className="mx-auto w-full max-w-[var(--layout-max-width)] px-4 sm:px-6 lg:px-8 py-12">
         <div className="mb-8 flex items-center" aria-hidden="true">
           <div className="h-px flex-1 bg-line" />
           <svg viewBox="0 0 120 20" className="mx-4 h-4 w-20 text-brand" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">

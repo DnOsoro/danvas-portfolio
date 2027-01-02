@@ -51,8 +51,8 @@ export default function AboutPage() {
           </ul>
         </div>
 
-        <div className="mt-14 rounded-panel border border-tint-border bg-tint p-7 md:p-9">
-          <p className="label">{aboutContent.philosophy.heading}</p>
+        <div className="mt-14 rounded-card border border-tint-border bg-tint p-7 md:p-9">
+          <p className="label font-bold text-ink">{aboutContent.philosophy.heading}</p>
           <div className="mt-3 max-w-3xl space-y-3 text-sm leading-relaxed text-ink-muted md:text-base">
             {aboutContent.philosophy.paragraphs.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>

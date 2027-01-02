@@ -23,7 +23,7 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-line/60 bg-canvas/80 backdrop-blur-md">
-      <div className="mx-auto w-full max-w-[var(--layout-max-width)] px-6 grid grid-cols-[1fr_auto] items-center gap-x-4 py-3 md:grid-cols-[1fr_auto_1fr] md:py-4">
+      <div className="mx-auto w-full max-w-[var(--layout-max-width)] px-4 sm:px-6 lg:px-8 grid grid-cols-[1fr_auto] items-center gap-x-4 py-3 md:grid-cols-[1fr_auto_1fr] md:py-4">
         <Link
           href="/"
           className="justify-self-start rounded-full text-lg font-semibold tracking-tight text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"

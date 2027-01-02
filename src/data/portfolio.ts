@@ -190,19 +190,64 @@ export const principles = [
 export const stackGroups = [
   {
     title: "Data Engineering & Lakehouse",
-    items: ["Python", "SQL", "Pandas", "NumPy", "DuckDB", "Apache Spark", "PySpark", "Databricks", "Delta Lake", "Airflow", "AWS"],
+    items: [
+      "Python",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "DuckDB",
+      "PySpark",
+      "Delta Lake",
+      "Airflow",
+      "ETL/ELT",
+      "Parquet",
+    ],
   },
   {
     title: "Analytics & Business Intelligence",
-    items: ["Power BI", "DAX", "Tableau", "Excel", "ETL/ELT", "Statistical Analysis", "Data Quality", "KPI Reporting"],
+    items: [
+      "Power BI",
+      "DAX",
+      "Tableau",
+      "Excel",
+      "Power Query",
+      "Statistical Analysis",
+      "EDA",
+    ],
   },
   {
-    title: "AI & Data Applications",
-    items: ["LLMs", "RAG", "Text-to-SQL", "Semantic Search", "Vector Retrieval", "Document Processing", "FastAPI"],
+    title: "Databases & Data Modelling",
+    items: [
+      "PostgreSQL",
+      "MongoDB Atlas",
+      "Star Schema",
+      "Dimensional Modelling",
+      "Data Quality",
+    ],
   },
   {
-    title: "Development & Infrastructure",
-    items: ["PostgreSQL", "Git", "Linux", "Docker", "Next.js", "REST APIs"],
+    title: "Applied AI & Systems",
+    items: [
+      "LLMs",
+      "RAG",
+      "Text-to-SQL",
+      "Semantic Search",
+      "Vector Retrieval",
+      "FastAPI",
+    ],
+  },
+  {
+    title: "Cloud & Engineering Ops",
+    items: [
+      "AWS",
+      "Docker",
+      "Linux",
+      "Git",
+      "GitHub",
+      "REST APIs",
+      "Next.js",
+      "TypeScript",
+    ],
   },
 ];
 
